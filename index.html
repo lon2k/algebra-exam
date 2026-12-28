@@ -155,6 +155,11 @@ footer p { margin: 0 0 6px; }
   .answer summary { grid-template-columns: 1.6rem minmax(0, 1fr) 12px; padding-inline: 5px; }
   .zoom button { min-height: 42px; }
 }
+
+.site-tabs{display:flex;gap:22px;padding-inline:var(--gutter);border-bottom:1px solid var(--line)}
+.site-tabs a{padding:10px 4px 8px;text-decoration:none;color:var(--muted);border-bottom:2px solid transparent}
+.site-tabs a[aria-current]{border-color:var(--accent);color:var(--ink);font-weight:650}
+.site-tabs a:hover{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -165,6 +170,7 @@ footer p { margin: 0 0 6px; }
   </div>
   <input class="search" type="search" placeholder="Найти по номеру или теме" aria-label="Поиск по вопросам" hidden>
 </header>
+<nav class="site-tabs" aria-label="Разделы сайта"><a href="./index.html" aria-current="page">Ответы</a><a href="./practice.html">Практика</a></nav>
 <main>
 <p class="empty" role="status" hidden>По вашему запросу ничего не найдено.</p>
 <section class="topic"><h2>Билинейные и квадратичные формы</h2>
